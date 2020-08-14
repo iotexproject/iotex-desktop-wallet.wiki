@@ -24,7 +24,7 @@ sha512: qu+kDkAxpJpGWGv3nQNItEtQ8darJFpdYQk5gfaeTUgSC0L42BFZs3J5rokUYDA/EcfxqiYk
 releaseDate: '2020-06-14T01:35:49.891Z'
 ```
 
-The `sha512` is the hash of the installer file. It is base64 enconded. You can check and compare using this command
+The `sha512` is the hash of the installer file. It is base64 encoded. You can check and compare using this command
 ```
 shasum  -a 512 path.to.file | xxd -r -p | base64
 ```
